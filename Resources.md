@@ -10,6 +10,7 @@ Anyone may add links to this page.
 [More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog)
 
 [Customizing stuartsierra/component](http://tangrammer.github.io/posts/12-12-2014-bigbang.html) (@tangrammer blog)
+
 &nbsp;
 
 
