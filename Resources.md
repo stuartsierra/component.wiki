@@ -20,6 +20,8 @@ Anyone may add links to this page.
 
 [juxt/modular](https://github.com/juxt/modular) - readymade components, templates, & utilities
 
+[modularity.org](http://modularity.org) - a choice of application templates to get started quickly with a component-based application
+
 [milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
 
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
