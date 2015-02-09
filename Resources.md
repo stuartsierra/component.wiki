@@ -1,0 +1,48 @@
+This page lists resources related to the Component library.
+
+Anyone may add links to this page.
+
+&nbsp;
+
+
+## Examples, documentation, and presentations
+
+[More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog)
+
+&nbsp;
+
+
+## Built on or designed to work with this library
+
+[danielsz/system](https://github.com/danielsz/system) - readmade components
+
+[james-henderson/phoenix](https://github.com/james-henderson/phoenix) - A plugin for configuring, co-ordinating and reloading Components; [Phoenix release announcement](https://groups.google.com/d/topic/clojure/Ii9xIus8z_A/discussion)
+
+[juxt/modular](https://github.com/juxt/modular) - readymade components, templates, & utilities
+
+[milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
+
+[otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
+
+[weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
+
+[weavejester/reloaded.repl](https://github.com/weavejester/reloaded.repl) - REPL functions to support the reloaded workflow
+
+&nbsp;
+
+
+## Similar work not using this library
+
+[juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
+
+[mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
+
+[palletops/leaven](https://github.com/palletops/leaven) - component composition library for Clojure and ClojureScript; [Leaven release announcement](https://groups.google.com/d/topic/clojure/A4xIitQWloU/discussion)
+
+[Prismatic/plumbing](https://github.com/Prismatic/plumbing) - dataflow-structured function composition; [Graph blog post](http://blog.getprismatic.com/graph-abstractions-for-structured-computation/)
+
+[puppetlabs/trapperkeeper](https://github.com/puppetlabs/trapperkeeper) - services framework for Clojure / JVM applications; [Puppet Labs blog post](http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
+
+[vmarcinko/teuta](https://github.com/vmarcinko/teuta) - dependency-injection container; [Teuta blog post](http://pannoniancoder.blogspot.com/2013/10/introducing-teuta-laughingly-simple.html)
+
+[zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
