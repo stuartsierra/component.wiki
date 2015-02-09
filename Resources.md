@@ -11,6 +11,10 @@ Anyone may add links to this page.
 
 [Customizing stuartsierra/component](http://tangrammer.github.io/posts/12-12-2014-bigbang.html) (@tangrammer blog)
 
+[Compojure-api with Component](https://gist.github.com/Deraen/9d65f447593859dd07ae) (Juho Teperi)
+
+[Original Component mailing-list announcement](https://groups.google.com/d/topic/clojure/jXnxVZaP2K4/discussion)
+
 &nbsp;
 
 
@@ -32,6 +36,8 @@ Anyone may add links to this page.
 
 [quile/component-cljs](https://github.com/quile/component-cljs) - ClojureScript port of Component
 
+[RedBrainLabs/system-graph](https://github.com/RedBrainLabs/system-graph) - using Prismatic's Graph in large system composition... basically Graph + Lifecycle
+
 [tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
 
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
@@ -44,6 +50,8 @@ Anyone may add links to this page.
 
 
 ## Similar work not using this library
+
+[dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
 
 [juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
