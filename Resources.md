@@ -24,6 +24,12 @@ Anyone may add links to this page.
 
 [milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
 
+[milesian/BigBang](https://github.com/milesian/BigBang) decomplect your stuartsierra customization system from component/start
+
+[milesian/aop](https://github.com/milesian/aop) AOP - aspect oriented programming - in stuartsierra/component
+
+[tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
+
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
 
 [weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
