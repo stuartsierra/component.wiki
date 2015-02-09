@@ -25,9 +25,9 @@ Anyone may add links to this page.
 
 [milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
 
-[milesian/BigBang](https://github.com/milesian/BigBang) decomplect your stuartsierra customization system from component/start
+[milesian/BigBang](https://github.com/milesian/BigBang) - decomplect your stuartsierra customization system from component/start
 
-[milesian/aop](https://github.com/milesian/aop) (AOP) Aspect Oriented Programming in stuartsierra/component
+[milesian/aop](https://github.com/milesian/aop) - (AOP) Aspect Oriented Programming in stuartsierra/component
 
 [quile/component-cljs](https://github.com/quile/component-cljs) - ClojureScript port of Component
 
