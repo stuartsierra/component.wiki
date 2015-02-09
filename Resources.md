@@ -9,6 +9,7 @@ Anyone may add links to this page.
 
 [More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog)
 
+[Customizing stuartsierra/component](http://tangrammer.github.io/posts/12-12-2014-bigbang.html) (@tangrammer blog)
 &nbsp;
 
 
@@ -26,7 +27,7 @@ Anyone may add links to this page.
 
 [milesian/BigBang](https://github.com/milesian/BigBang) decomplect your stuartsierra customization system from component/start
 
-[milesian/aop](https://github.com/milesian/aop) AOP - aspect oriented programming - in stuartsierra/component
+[milesian/aop](https://github.com/milesian/aop) (AOP) Aspect Oriented Programming in stuartsierra/component
 
 [tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
 
