@@ -29,6 +29,8 @@ Anyone may add links to this page.
 
 [milesian/aop](https://github.com/milesian/aop) (AOP) Aspect Oriented Programming in stuartsierra/component
 
+[quile/component-cljs](https://github.com/quile/component-cljs) - ClojureScript port of Component
+
 [tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
 
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
