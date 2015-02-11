@@ -7,13 +7,15 @@ Anyone may add links to this page.
 
 ## Examples, documentation, and presentations
 
-[More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog)
+[More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog, June 2014)
 
-[Customizing stuartsierra/component](http://tangrammer.github.io/posts/12-12-2014-bigbang.html) (@tangrammer blog)
+[DIY NoSQL part deux: interchangeable parts](http://adambard.com/blog/diy-nosql-revisited/) (Adam Bard's blog, June 2014)
 
-[Compojure-api with Component](https://gist.github.com/Deraen/9d65f447593859dd07ae) (Juho Teperi)
+[Customizing stuartsierra/component](http://tangrammer.github.io/posts/12-12-2014-bigbang.html) (@tangrammer blog, Dec. 2014))
 
-[Original Component mailing-list announcement](https://groups.google.com/d/topic/clojure/jXnxVZaP2K4/discussion)
+[Compojure-api with Component](https://gist.github.com/Deraen/9d65f447593859dd07ae) (Juho Teperi, October 2014)
+
+[Original Component announcement](https://groups.google.com/d/topic/clojure/jXnxVZaP2K4/discussion) (Clojure mailing list, November 2013)
 
 &nbsp;
 
