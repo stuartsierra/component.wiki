@@ -28,6 +28,8 @@ Anyone may add links to this page.
 
 [james-henderson/phoenix](https://github.com/james-henderson/phoenix) - A plugin for configuring, co-ordinating and reloading Components; [Phoenix release announcement](https://groups.google.com/d/topic/clojure/Ii9xIus8z_A/discussion)
 
+[jjl/oolong](https://github.com/jjl/oolong) - component loader based on EDN config file
+
 [juxt/modular](https://github.com/juxt/modular) - readymade components, templates, & utilities
 
 [modularity.org](http://modularity.org) - a choice of application templates to get started quickly with a component-based application
