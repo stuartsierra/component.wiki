@@ -7,6 +7,8 @@ Anyone may add links to this page.
 
 ## Examples, documentation, and presentations
 
+[Testing and Modularity](https://tbaldridge.pivotshare.com/media/testing-episode-1/22222/feature) (Timothy Baldridge's Clojure Tutorial videos)
+
 [More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog, June 2014)
 
 [DIY NoSQL part deux: interchangeable parts](http://adambard.com/blog/diy-nosql-revisited/) (Adam Bard's blog, June 2014)
