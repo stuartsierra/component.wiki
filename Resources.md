@@ -7,6 +7,8 @@ Anyone may add links to this page.
 
 ## Examples, documentation, and presentations
 
+[Composing Stuart Sierra's components](https://groups.google.com/d/topic/clojure/2-baBp61XTs/discussion) (Clojure mailing list, March 2015)
+
 [Testing and Modularity](https://tbaldridge.pivotshare.com/media/testing-episode-1/22222/feature) (Timothy Baldridge's Clojure Tutorial videos)
 
 [More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog, June 2014)
