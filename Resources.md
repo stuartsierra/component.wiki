@@ -69,6 +69,8 @@ Anyone may add links to this page.
 
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
 
+[dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
+
 [juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
 [mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
