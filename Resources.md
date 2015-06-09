@@ -1,7 +1,5 @@
 This page lists resources related to the Component library.
 
-Anyone may add links to this page.
-
 &nbsp;
 
 
