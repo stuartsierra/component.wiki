@@ -1,0 +1,31 @@
+Libraries and tools built on top of or designed to work with Component.
+
+[danielsz/system](https://github.com/danielsz/system) - readmade components
+
+[flyingmachine/liberator-unbound](https://github.com/flyingmachine/liberator-unbound) - create functions which generate [Liberator](http://clojure-liberator.github.io/liberator/) resources, works with Component
+
+[james-henderson/phoenix](https://github.com/james-henderson/phoenix) - A plugin for configuring, co-ordinating and reloading Components; [Phoenix release announcement](https://groups.google.com/d/topic/clojure/Ii9xIus8z_A/discussion)
+
+[jjl/oolong](https://github.com/jjl/oolong) - component loader based on EDN config file; [Oolong release announcement](https://groups.google.com/d/topic/clojure/T_skapDqZ0U/discussion)
+
+[juxt/modular](https://github.com/juxt/modular) - readymade components, templates, & utilities
+
+[modularity.org](http://modularity.org) - a choice of application templates to get started quickly with a component-based application
+
+[milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
+
+[milesian/BigBang](https://github.com/milesian/BigBang) - decomplect your stuartsierra customization system from component/start
+
+[milesian/aop](https://github.com/milesian/aop) - (AOP) Aspect Oriented Programming in stuartsierra/component
+
+[quile/component-cljs](https://github.com/quile/component-cljs) - ClojureScript port of Component
+
+[RedBrainLabs/system-graph](https://github.com/RedBrainLabs/system-graph) - using Prismatic's Graph in large system composition... basically Graph + Lifecycle
+
+[tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
+
+[otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
+
+[weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
+
+[weavejester/reloaded.repl](https://github.com/weavejester/reloaded.repl) - REPL functions to support the reloaded workflow
