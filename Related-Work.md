@@ -1,0 +1,19 @@
+Work by others which is similar to, but not based on, Component. Different approaches, different solutions.
+
+[dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
+
+[dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
+
+[juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
+
+[mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
+
+[palletops/leaven](https://github.com/palletops/leaven) - component composition library for Clojure and ClojureScript; [Leaven release announcement](https://groups.google.com/d/topic/clojure/A4xIitQWloU/discussion)
+
+[Prismatic/plumbing](https://github.com/Prismatic/plumbing) - dataflow-structured function composition; [Graph blog post](http://blog.getprismatic.com/graph-abstractions-for-structured-computation/)
+
+[puppetlabs/trapperkeeper](https://github.com/puppetlabs/trapperkeeper) - services framework for Clojure / JVM applications; [Puppet Labs blog post](http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
+
+[vmarcinko/teuta](https://github.com/vmarcinko/teuta) - dependency-injection container; [Teuta blog post](http://pannoniancoder.blogspot.com/2013/10/introducing-teuta-laughingly-simple.html)
+
+[zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
