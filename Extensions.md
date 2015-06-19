@@ -29,3 +29,5 @@ Libraries and tools built on top of or designed to work with Component.
 [weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
 
 [weavejester/reloaded.repl](https://github.com/weavejester/reloaded.repl) - REPL functions to support the reloaded workflow
+
+[xsc/peripheral](https://github.com/xsc/peripheral) - aims to facilitate the creation of components and component systems
