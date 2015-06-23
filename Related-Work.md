@@ -4,6 +4,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
 
+[james-henderson/yoyo](https://github.com/james-henderson/yoyo) - starting, reloading (via clojure.tools.namespace) and stopping Clojure systems in a functional style
+
 [juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
 [mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
