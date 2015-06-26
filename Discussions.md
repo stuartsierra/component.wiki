@@ -1,5 +1,7 @@
 Links to examples, presentations, screencasts, and posts about Component on blogs and mailing lists.
 
+[Component, meet Schema](http://blog.juxt.pro/posts/component-meet-schema.html) (JUXT blog, June 2015)
+
 [Actually using component](https://groups.google.com/d/topic/clojure/A5oqstYWhg8/discussion) (Clojure mailing list, June 2015)
 
 [Minimum Viable Database Component](https://groups.google.com/d/topic/clojure/jAG2vYPL3jM/discussion) (Clojure mailing list, April 2015)
