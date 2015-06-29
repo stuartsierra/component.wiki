@@ -8,6 +8,8 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 
 [reasons to choose defrecord vs reify](https://groups.google.com/d/topic/clojure/xqU_JSFWK-k/discussion) (Clojure mailing list, April 2015)
 
+[How to use Stuart Sierra's component library in Clojure](http://stackoverflow.com/questions/29070883/how-to-use-stuart-sierras-component-library-in-clojure) (Stackoverflow, March 2015)
+
 [Composing Stuart Sierra's components](https://groups.google.com/d/topic/clojure/2-baBp61XTs/discussion) (Clojure mailing list, March 2015)
 
 [Testing and Modularity](https://tbaldridge.pivotshare.com/media/testing-episode-1/22222/feature) (Timothy Baldridge's Clojure Tutorial videos)
