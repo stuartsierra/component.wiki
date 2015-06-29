@@ -25,3 +25,5 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 [com.stuartsierra/component & ring/compojure example](https://groups.google.com/d/topic/clojure/12-j2DeSLEI/discussion) (Clojure mailing list, October 2014)
 
 [Original Component announcement](https://groups.google.com/d/topic/clojure/jXnxVZaP2K4/discussion) (Clojure mailing list, November 2013)
+
+[My Clojure Workflow, Reloaded](http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded) (Relevance blog, June 2013) the post that started it all
