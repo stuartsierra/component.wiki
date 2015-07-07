@@ -1,5 +1,7 @@
 Links to examples, presentations, screencasts, and posts about Component on blogs and mailing lists.
 
+[Pepa DMS](https://github.com/bevuta/pepa) - (example application) a document management system written in Clojure/ClojureScript using Component
+
 [Component, meet Schema](http://blog.juxt.pro/posts/component-meet-schema.html) (JUXT blog, June 2015)
 
 [Actually using component](https://groups.google.com/d/topic/clojure/A5oqstYWhg8/discussion) (Clojure mailing list, June 2015)
