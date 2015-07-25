@@ -1,6 +1,6 @@
 Libraries and tools built on top of or designed to work with Component.
 
-[danielsz/system](https://github.com/danielsz/system) - readmade components
+[danielsz/system](https://github.com/danielsz/system) - readymade components
 
 [flyingmachine/liberator-unbound](https://github.com/flyingmachine/liberator-unbound) - create functions which generate [Liberator](http://clojure-liberator.github.io/liberator/) resources, works with Component
 
