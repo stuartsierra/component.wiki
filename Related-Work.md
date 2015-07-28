@@ -21,3 +21,5 @@ Work by others which is similar to, but not based on, Component. Different appro
 [vmarcinko/teuta](https://github.com/vmarcinko/teuta) - dependency-injection container; [Teuta blog post](http://pannoniancoder.blogspot.com/2013/10/introducing-teuta-laughingly-simple.html)
 
 [zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
+
+[The Abstract Container Pattern](http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
