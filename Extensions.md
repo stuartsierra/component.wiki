@@ -12,6 +12,8 @@ Libraries and tools built on top of or designed to work with Component.
 
 [modularity.org](http://modularity.org) - a choice of application templates to get started quickly with a component-based application
 
+[matthiasn/systems-toolbox](https://github.com/matthiasn/systems-toolbox) - Tools and building blocks for building Systems in Clojure
+
 [milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
 
 [milesian/BigBang](https://github.com/milesian/BigBang) - decomplect your stuartsierra customization system from component/start
