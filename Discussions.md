@@ -1,5 +1,8 @@
 Links to examples, presentations, screencasts, and posts about Component on blogs and mailing lists.
 
+[retries & restarts in production](https://groups.google.com/d/topic/clojure/JCvKLIsfSgA/discussion)
+(Clojure mailing list, September 2015) - "how do you use Component when the application logic involves retrying failed components?"
+
 [when object-orientation works (a rule of thumb)](http://somethingdoneright.net/2015/07/30/when-object-orientation-works-a-rule-of-thumb.html) (Bert Muthalaly's blog, July 2015) - "You can see an example of object-oriented approach sneaking into a functional language …"
 
 [component: dynamic configuration](https://groups.google.com/d/topic/clojure/vKPdRbH7kfM/discussion) (Clojure mailing list, July 2015)
