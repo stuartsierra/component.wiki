@@ -34,4 +34,6 @@ Libraries and tools built on top of or designed to work with Component.
 
 [weavejester/reloaded.repl](https://github.com/weavejester/reloaded.repl) - REPL functions to support the reloaded workflow
 
+[weavejester/suspendable](https://github.com/weavejester/suspendable) - Introduces a new protocol, `Suspendable`, that adds two new methods, `suspend` and `resume`, for facilitating a “soft reset” of a system.
+
 [xsc/peripheral](https://github.com/xsc/peripheral) - aims to facilitate the creation of components and component systems
