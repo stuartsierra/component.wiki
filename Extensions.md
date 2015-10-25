@@ -31,6 +31,7 @@ Libraries and tools built on top of or designed to work with Component.
 [weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
 
 [weavejester/duct-figwheel-component](https://github.com/weavejester/duct-figwheel-component) - a component for the [Figwheel](https://github.com/bhauman/lein-figwheel) ClojureScript development tool
+[weavejester/duct-ragtime-component](https://github.com/weavejester/duct-ragtime-component) - a component for [Ragtime](https://github.com/weavejester/ragtime)
 
 [weavejester/reloaded.repl](https://github.com/weavejester/reloaded.repl) - REPL functions to support the reloaded workflow
 
