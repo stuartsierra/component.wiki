@@ -39,4 +39,4 @@ Libraries and tools built on top of or designed to work with Component.
 
 [xsc/peripheral](https://github.com/xsc/peripheral) - aims to facilitate the creation of components and component systems
 
-[mpenet/component](https://github.com/mpenet/component) - A direct port or component for [Pixie](https://github.com/pixie-lang/pixie)
+[mpenet/component](https://github.com/mpenet/component) - A direct port of component for [Pixie](https://github.com/pixie-lang/pixie)
