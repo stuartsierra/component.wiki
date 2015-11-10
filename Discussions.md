@@ -25,6 +25,8 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 
 [Testing and Modularity](https://tbaldridge.pivotshare.com/media/testing-episode-1/22222/feature) (Timothy Baldridge's Clojure Tutorial videos)
 
+[Components with Clojure](https://skillsmatter.com/skillscasts/5820-components-with-clojure) (A Skills Matter talk by Malcom Sparks)
+
 [component-pedestal.clj](https://gist.github.com/fogus/5db69dc7a101e6e3fa40) - short example showing one way to use Component with [Pedestal](https://github.com/pedestal/pedestal) (GitHub Gist, October 2014)
 
 [More Open-Source Clojure Systems, Please](http://www.uswitch.com/tech/more-open-source-clojure-systems-please/) (uSwitch blog, June 2014)
