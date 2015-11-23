@@ -15,6 +15,8 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 
 [Actually using component](https://groups.google.com/d/topic/clojure/A5oqstYWhg8/discussion) (Clojure mailing list, June 2015)
 
+[Structuring Clojure Web Applications](https://www.booleanknot.com/blog/2015/05/22/structuring-clojure-web-apps.html) (James Reeves' blog, May 2015)
+
 [Minimum Viable Database Component](https://groups.google.com/d/topic/clojure/jAG2vYPL3jM/discussion) (Clojure mailing list, April 2015)
 
 [reasons to choose defrecord vs reify](https://groups.google.com/d/topic/clojure/xqU_JSFWK-k/discussion) (Clojure mailing list, April 2015)
