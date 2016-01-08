@@ -1,6 +1,10 @@
 Links to examples, presentations, screencasts, and posts about Component on blogs and mailing lists.
 
+Roughly in reverse-chronological order:
+
 [The Beauty of Clojure](https://www.reddit.com/r/Clojure/comments/3zppdn/the_beauty_of_clojure/) (Reddit  /r/clojure) - long discussion about different state-management frameworks for Clojure
+
+[A Tutorial To Stuart Sierra's Component](https://christopherdbui.com/a-tutorial-of-stuart-sierras-component-for-clojure/) - example using core.async channels and worker processes
 
 [Clojure Dev Environment](https://groups.google.com/d/topic/clojure/E1FHI_RIWp8/discussion) (Clojure mailing list October 2015) - various examples and screencasts of interactive Clojure development, including Component
 
