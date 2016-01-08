@@ -1,5 +1,7 @@
 Links to examples, presentations, screencasts, and posts about Component on blogs and mailing lists.
 
+[The Beauty of Clojure](https://www.reddit.com/r/Clojure/comments/3zppdn/the_beauty_of_clojure/) (Reddit  /r/clojure) - long discussion about different state-management frameworks for Clojure
+
 [Clojure Dev Environment](https://groups.google.com/d/topic/clojure/E1FHI_RIWp8/discussion) (Clojure mailing list October 2015) - various examples and screencasts of interactive Clojure development, including Component
 
 [retries & restarts in production](https://groups.google.com/d/topic/clojure/JCvKLIsfSgA/discussion)
