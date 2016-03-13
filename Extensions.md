@@ -28,6 +28,8 @@ Libraries and tools built on top of or designed to work with Component.
 
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
 
+[walmartlabs/system-viz](https://github.com/walmartlabs/system-viz) - Graphviz visualization of a component system
+
 [weavejester/duct](https://github.com/weavejester/duct) - minimal framework for building web applications in Clojure
 
 [weavejester/duct-figwheel-component](https://github.com/weavejester/duct-figwheel-component) - a component for the [Figwheel](https://github.com/bhauman/lein-figwheel) ClojureScript development tool
