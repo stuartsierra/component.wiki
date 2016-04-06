@@ -18,6 +18,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [puppetlabs/trapperkeeper](https://github.com/puppetlabs/trapperkeeper) - services framework for Clojure / JVM applications; [Puppet Labs blog post](http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
 
+[rebort/scccw/components.md](https://github.com/reborg/scccw/blob/master/COMPONENTS.md) - a simple, convention-based, Clojure project organization. components.md is not a library or framework
+
 [ShaneKilkelly/clj-omni](https://github.com/ShaneKilkelly/clj-omni) - Simple, global service locator for Clojure
 
 [tolitius/mount](https://github.com/tolitius/mount) - mount is an alternative to the component approach with notable differences
