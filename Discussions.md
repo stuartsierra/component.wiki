@@ -2,6 +2,8 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 
 Roughly in reverse-chronological order:
 
+[How I Use Component](http://derek.troywest.com/articles/how-i-use-component) - Derek Troy-West
+
 [The Beauty of Clojure](https://www.reddit.com/r/Clojure/comments/3zppdn/the_beauty_of_clojure/) (Reddit  /r/clojure) - long discussion about different state-management frameworks for Clojure
 
 [A Tutorial To Stuart Sierra's Component](https://christopherdbui.com/a-tutorial-of-stuart-sierras-component-for-clojure/) - example using core.async channels and worker processes
