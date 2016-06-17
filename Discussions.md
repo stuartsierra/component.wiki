@@ -2,7 +2,7 @@ Links to examples, presentations, screencasts, and posts about Component on blog
 
 Roughly in reverse-chronological order:
 
-Stateful Components in Clojure: [Part 1](http://engineering.theladders.com/2016/04/18/stateful-components-in-clojure-part-1/) and [Part 2](http://engineering.theladders.com/2016/05/03/stateful-components-in-clojure-part-2/) - Ladders Engineering Blog
+Stateful Components in Clojure: [Part 1](http://engineering.theladders.com/2016/04/18/stateful-components-in-clojure-part-1/), [Part 2](http://engineering.theladders.com/2016/05/03/stateful-components-in-clojure-part-2/), and [Part 3](http://engineering.theladders.com/2016/06/08/stateful-components-in-clojure-part-3-on-testing/) - Ladders Engineering Blog
 
 [How I Use Component](http://derek.troywest.com/articles/how-i-use-component) - Derek Troy-West
 
