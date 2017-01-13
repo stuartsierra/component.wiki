@@ -12,6 +12,8 @@ Libraries and tools built on top of or designed to work with Component.
 
 [modularity.org](http://modularity.org) - a choice of application templates to get started quickly with a component-based application
 
+[martinklepsch/rum_system.cljs](https://gist.github.com/martinklepsch/8e8a924a9e2b3293688530e905fd3e4e) - Rum components to start/stop Component systems and inject them into React context
+
 [matthiasn/systems-toolbox](https://github.com/matthiasn/systems-toolbox) - Tools and building blocks for building Systems in Clojure
 
 [milesian/system-diagrams](https://github.com/milesian/system-diagrams) - get real time stuartsierra/component system visualisations
