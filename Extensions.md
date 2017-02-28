@@ -26,6 +26,8 @@ Libraries and tools built on top of or designed to work with Component.
 
 [RedBrainLabs/system-graph](https://github.com/RedBrainLabs/system-graph) - using Prismatic's Graph in large system composition... basically Graph + Lifecycle
 
+[stuartsierra/component.repl](https://github.com/stuartsierra/component.repl) - Development utilities for the Component framework and the "reloaded" workflow
+
 [tangrammer/co-dependency](https://github.com/tangrammer/co-dependency) - define cyclic dependency relations in stuartsierra/component 
 
 [otto-de/tesla-microservice](https://github.com/otto-de/tesla-microservice) - common basis for some of otto.de's microservices; [Tesla Microservice blog post](http://dev.otto.de/2015/01/30/we-released-the-basis-for-our-clojure-microservices/)
