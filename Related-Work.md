@@ -26,6 +26,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [tolitius/mount](https://github.com/tolitius/mount) - mount is an alternative to the component approach with notable differences
 
+[ur component.clj](https://gist.github.com/hiredman/075b45eaeb01e4b526ce6f8854685487) - "a minimal re-implementation of component to show just how little there is"
+
 [vmarcinko/teuta](https://github.com/vmarcinko/teuta) - dependency-injection container; [Teuta blog post](http://pannoniancoder.blogspot.com/2013/10/introducing-teuta-laughingly-simple.html)
 
 [zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
