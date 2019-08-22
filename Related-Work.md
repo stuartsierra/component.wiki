@@ -30,6 +30,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
 
+[The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
+
 ## Component-like libraries in other languages
 
 [Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
@@ -37,5 +39,3 @@ Work by others which is similar to, but not based on, Component. Different appro
 [Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
 
 [ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
-
-[The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
