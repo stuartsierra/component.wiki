@@ -2,6 +2,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
 
+[Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
+
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
 
 [dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
