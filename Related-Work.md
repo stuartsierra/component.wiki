@@ -1,14 +1,10 @@
 Work by others which is similar to, but not based on, Component. Different approaches, different solutions.
 
-[Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
-
-[Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
+## Alternative libraries in Clojure/ClojureScript
 
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
 
 [dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
-
-[ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
 
 [james-henderson/yoyo](https://github.com/james-henderson/yoyo) - starting, reloading (via clojure.tools.namespace) and stopping Clojure systems in a functional style; [yoyo announcement](https://groups.google.com/d/topic/clojure/PvCc5sSeSRY/discussion); [yoyo comparison with Component](https://github.com/james-henderson/yoyo/blob/master/articles/side-by-side.org)
 
@@ -34,4 +30,12 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
 
-[The Abstract Container Pattern](http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
+## Component-like libraries in other languages
+
+[Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
+
+[Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
+
+[ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
+
+[The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
