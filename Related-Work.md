@@ -41,3 +41,5 @@ Work by others which is similar to, but not based on, Component. Different appro
 [Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
 
 [ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
+
+[thi.ng/system](https://github.com/thi-ng/umbrella/tree/develop/packages/system) - TypeScript dependency-injection / lifecycle container for stateful app components
