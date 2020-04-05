@@ -1,6 +1,13 @@
 Work by others which is similar to, but not based on, Component. Different approaches, different solutions.
 
-## Alternative libraries in Clojure/ClojureScript
+## Contents
+
+* [Similar libraries in Clojure/ClojureScript](#clojure)
+* [Ports to other languages](#ports)
+
+<a name="clojure"></a>
+
+## Component-like libraries in Clojure/ClojureScript
 
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
 
@@ -34,7 +41,9 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
 
-## Component-like libraries in other languages
+<a name="ports"></a>
+
+## Component-like libraries ported to other languages
 
 [Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
 
