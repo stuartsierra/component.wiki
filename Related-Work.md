@@ -17,6 +17,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
+[weavejester/integrant](https://github.com/weavejester/integrant) - Micro-framework for data-driven architecture
+
 [mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
 
 [palletops/leaven](https://github.com/palletops/leaven) - component composition library for Clojure and ClojureScript; [Leaven release announcement](https://groups.google.com/d/topic/clojure/A4xIitQWloU/discussion)
