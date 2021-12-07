@@ -4,7 +4,7 @@ Roughly in reverse-chronological order:
 
 [More Boot](http://seancorfield.github.io/blog/2016/06/17/more-boot/) - Sean Corfield
 
-Stateful Components in Clojure: [Part 1](http://engineering.theladders.com/2016/04/18/stateful-components-in-clojure-part-1/), [Part 2](http://engineering.theladders.com/2016/05/03/stateful-components-in-clojure-part-2/), and [Part 3](http://engineering.theladders.com/2016/06/08/stateful-components-in-clojure-part-3-on-testing/) - Ladders Engineering Blog
+Stateful Components in Clojure: [Part 1](https://medium.com/@TheLaddersEng/stateful-components-in-clojure-part-1-6e819f51db14), [Part 2](https://medium.com/@TheLaddersEng/stateful-components-in-clojure-part-2-897aa28112da), and [Part 3](https://medium.com/@TheLaddersEng/stateful-components-in-clojure-part-3-on-testing-b02e994a54a7) - Ladders Engineering Blog
 
 [How I Use Component](http://derek.troywest.com/articles/how-i-use-component) - Derek Troy-West
 
