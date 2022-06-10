@@ -9,23 +9,21 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 ## Component-like libraries in Clojure/ClojureScript
 
-[darkleaf/di](https://github.com/darkleaf/di) - a dependency injection framework that allows you to define dependencies as cheaply as defining function arguments
-
-[strojure/fitter](https://github.com/strojure/fitter) - System component management library
-
-[ferdinand-beyer/init](https://github.com/ferdinand-beyer/init) - application initialization and dependency injection, inspired by Integrant, Component, Dagger 2, Guice, Spring, and CDI.
-
-[juxt/clip](https://github.com/juxt/clip) - Dependency injection for Clojure and Clojurescript. Components can be async.
-
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
+
+[darkleaf/di](https://github.com/darkleaf/di) - a dependency injection framework that allows you to define dependencies as cheaply as defining function arguments
 
 [dubiousdavid/system](https://github.com/dubiousdavid/system) -  Start and stop services in a particular order
 
+[ferdinand-beyer/init](https://github.com/ferdinand-beyer/init) - application initialization and dependency injection, inspired by Integrant, Component, Dagger 2, Guice, Spring, and CDI.
+
+[hiredman: ur component.clj](https://gist.github.com/hiredman/075b45eaeb01e4b526ce6f8854685487) - "a minimal re-implementation of component to show just how little there is"
+
 [james-henderson/yoyo](https://github.com/james-henderson/yoyo) - starting, reloading (via clojure.tools.namespace) and stopping Clojure systems in a functional style; [yoyo announcement](https://groups.google.com/d/topic/clojure/PvCc5sSeSRY/discussion); [yoyo comparison with Component](https://github.com/james-henderson/yoyo/blob/master/articles/side-by-side.org)
 
-[juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
+[juxt/clip](https://github.com/juxt/clip) - Dependency injection for Clojure and Clojurescript. Components can be async.
 
-[weavejester/integrant](https://github.com/weavejester/integrant) - Micro-framework for data-driven architecture
+[juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
 [mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
 
@@ -39,17 +37,19 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [ShaneKilkelly/clj-omni](https://github.com/ShaneKilkelly/clj-omni) - Simple, global service locator for Clojure
 
-[tolitius/mount](https://github.com/tolitius/mount) - mount is an alternative to the component approach with notable differences
+[strojure/fitter](https://github.com/strojure/fitter) - System component management library
 
 [teknql/systemic](https://github.com/teknql/systemic) - similar to mount
 
-[ur component.clj](https://gist.github.com/hiredman/075b45eaeb01e4b526ce6f8854685487) - "a minimal re-implementation of component to show just how little there is"
+[tolitius/mount](https://github.com/tolitius/mount) - mount is an alternative to the component approach with notable differences
 
 [vmarcinko/teuta](https://github.com/vmarcinko/teuta) - dependency-injection container; [Teuta blog post](http://pannoniancoder.blogspot.com/2013/10/introducing-teuta-laughingly-simple.html)
 
+[weavejester/integrant](https://github.com/weavejester/integrant) - Micro-framework for data-driven architecture
+
 [zcaudate/hara](https://github.com/zcaudate/hara) - Clojure utility library, including a reimplementation of components; [hara.component blog post](http://z.caudate.me/hara-component-just-a-bit-more-structure/)
 
-[The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
+[zcaudate: The Abstract Container Pattern](http://web.archive.org/web/20170713150333/http://z.caudate.me/the-abstract-container-pattern/) by [Chris Zheng](https://github.com/zcaudate) and [discussion](https://groups.google.com/d/topic/clojure/IpO-kHBO40Q/discussion) on the Clojure mailing list
 
 <a name="ports"></a>
 
