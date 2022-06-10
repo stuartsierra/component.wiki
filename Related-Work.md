@@ -9,6 +9,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 ## Component-like libraries in Clojure/ClojureScript
 
+[ferdinand-beyer/init](https://github.com/ferdinand-beyer/init) - application initialization and dependency injection, inspired by Integrant, Component, Dagger 2, Guice, Spring, and CDI.
+
 [juxt/clip](https://github.com/juxt/clip) - Dependency injection for Clojure and Clojurescript. Components can be async.
 
 [dar-clojure/container](https://github.com/dar-clojure/container) - Dependency injection container
