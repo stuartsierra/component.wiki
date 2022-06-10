@@ -55,10 +55,10 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 ## Component-like libraries ported to other languages
 
-[Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
+Haskell: [Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html) - Haskell library for stateful components inspired by this Component
 
-[Component (Racket)](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
+JavaScript: [ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
 
-[ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
+Racket: [Component](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
 
-[thi.ng/system](https://github.com/thi-ng/umbrella/tree/develop/packages/system) - TypeScript dependency-injection / lifecycle container for stateful app components
+TypeScript: [thi.ng/system](https://github.com/thi-ng/umbrella/tree/develop/packages/system) - TypeScript dependency-injection / lifecycle container for stateful app components
