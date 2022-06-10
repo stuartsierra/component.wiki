@@ -9,6 +9,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 ## Component-like libraries in Clojure/ClojureScript
 
+[darkleaf/di](https://github.com/darkleaf/di) - a dependency injection framework that allows you to define dependencies as cheaply as defining function arguments
+
 [strojure/fitter](https://github.com/strojure/fitter) - System component management library
 
 [ferdinand-beyer/init](https://github.com/ferdinand-beyer/init) - application initialization and dependency injection, inspired by Integrant, Component, Dagger 2, Guice, Spring, and CDI.
