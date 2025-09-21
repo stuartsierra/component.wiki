@@ -25,6 +25,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [juxt/jig](https://github.com/juxt/jig) - application harness for interactive development
 
+[lukaszkorecki/oreo](https://github.com/lukaszkorecki/oreo) - combines Component and Aero to declaratively define your system, configuration, and components in a single config.edn file.
+
 [mccraigmccraig/clomponents](https://github.com/mccraigmccraig/clomponents) - component management for Clojure apps
 
 [palletops/leaven](https://github.com/palletops/leaven) - component composition library for Clojure and ClojureScript; [Leaven release announcement](https://groups.google.com/d/topic/clojure/A4xIitQWloU/discussion)
