@@ -31,6 +31,8 @@ Work by others which is similar to, but not based on, Component. Different appro
 
 [palletops/leaven](https://github.com/palletops/leaven) - component composition library for Clojure and ClojureScript; [Leaven release announcement](https://groups.google.com/d/topic/clojure/A4xIitQWloU/discussion)
 
+[piotr-yuxuan/closeable-map](https://github.com/piotr-yuxuan/closeable-map) - a map that implement Closeable by recursively calling `.close` on its values
+
 [Prismatic/plumbing](https://github.com/Prismatic/plumbing) - dataflow-structured function composition; [Graph blog post](http://blog.getprismatic.com/graph-abstractions-for-structured-computation/)
 
 [puppetlabs/trapperkeeper](https://github.com/puppetlabs/trapperkeeper) - services framework for Clojure / JVM applications; [Puppet Labs blog post](http://puppetlabs.com/blog/new-era-application-services-puppet-labs)
