@@ -63,6 +63,8 @@ Haskell: [Bento](https://hackage.haskell.org/package/bento-0.1.0/docs/Bento.html
 
 JavaScript: [ecosystem](https://www.npmjs.com/package/ecosystem) - JavaScript/Node.js library based on Component
 
+Python: [python-components](https://github.com/lucassant95/python-components) - lightweight Python framework for managing the lifecycle and dependencies of stateful components, inspired by this Component
+
 Racket: [Component](https://docs.racket-lang.org/component/) - Racket Scheme library for stateful components inspired by this Component
 
 TypeScript: [thi.ng/system](https://github.com/thi-ng/umbrella/tree/develop/packages/system) - TypeScript dependency-injection / lifecycle container for stateful app components
